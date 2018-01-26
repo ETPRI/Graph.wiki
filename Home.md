@@ -1,3 +1,8 @@
+:2018-01-26: create javascript object  {Id: __,  elementIDR: __,  data:  }
+
+user menu - drop down, button
+widgets - buttons, input, drop down, edit id
+
 amy-record script :2018-01-25: 
 
 search input record when you lose focus
