@@ -1,3 +1,5 @@
+:2018-01-28: add record button, Play script button
+
 :2018-01-26: create javascript object  {Id: __,  elementIDR: __,  data:  }
 
 user menu - drop down, button
